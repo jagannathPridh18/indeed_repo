@@ -1,0 +1,151 @@
+
+
+===== OCR from resume_page_1.png =====
+
+Nickolas Karen, CSSBB
+Sr. Manager II, Technical Operations — Process Engineering
+ASQ — Certified LEAN Six Sigma Black Belt
+Professional Overview
+= Senior management professional with extensive knowledge in electromechanical engineering and operations.
+= Proven ability to lead cross-functional teams and manage actions to meet key project timelines.
+= Skilled in developing and tracking metrics, goals, and corresponding (Cl) process improvement initiatives.
+= (Certified in LEAN and Six Sigma Methodologies with numerous cost-saving project incorporations.
+= Experienced RCCA, 8D, MSA, and other associated quality tools and defect reduction processes.
+Contact Information Education & Certifications Software
+= Address: Cedar Park, Texas = McLennan Community College =  ERP/MES: Maney, Epicor, Solumina, JPS,
+= phone Associate of Arts in Business & Industry Paperless, PLM, PDM
+= email: [| = University of Alabama = Data Visualization: Minitab, Power BI,
+Bachelor of Arts in Interdisciplinary Studies Tableau, Midas ~
+. Focused Depth Study in Leadership . Programming: CAM350, Fuji Flexa, Juki HLC,
+Awards & Recognition Circuit Cam, Factory Logix, Valor, Aegis
+® American Society for Quality (ASQ) "=  Modeling/Tooling: AutoCAD, Solidworks,
+* Chairman Award 2020 — Business Certified Six Sigma Black Belt, Certified Atlas Copco, Desoutter
+Continuity Plan January 2018 — Calibration & Harmonization = Microsoft: Word, PowerPoint, Visio, Project,
+® Stars Award 2024 - Pilot Line Project Access, Advanced Excel, SharePoint
+Development
+Professional Experience
+Sr. Manager II, Technical Operations - Process Engineering
+BAE Systems Inc. / July 2019 - Present
+Guide the Technical Operations Engineering & Maintenance teams in supporting Military and Defense programs.
+= Support 24-hour operations of Circuit Card Assembly — (SMT) / Final Assembly factories.
+= Manage a team of 20 Process & Project Engineers of various levels including employee development, performance
+reviews, hiring/recruitment, training, and mentorship/guidance/coaching.
+= Awarded for my leadership in executing a Business Continuity Plan where we relocated our entire operations to a
+new site within a three-month timeframe — Completed over 100 equipment validations, scheduled, and managed
+onsite vendor visitations, and developed team (IMS) Integrated Master Schedule.
+Develop department strategies and roadmaps to meet customer requirements and commitments.
+= Lead Process Engineering CapEx projects to improve factory KPIs.
+= Qutline department 3—-5-year Roadmap to implement new technologies, software, and automation.
+= Create and manage department Cl projects utilizing Power Bl visualization and MS Project.
+= Work with OPM’s on budgets and ROM'’s for new aerospace customer programs.
+Engage Senior Management with solutions and recommendations for the Factory Workplace of the Future.
+= Member of the FWoF team that discusses the implementation of new/future technologies.
+= Evaluation of Industry 4.0: Big Data Analytics, 10T, Robotics, Automation, AR/VR, Machine Interface/simulations,
+Additive Manufacturing, and System Integration.
+= Cross-site (NH. Corporate) collaborator on application projects and various deployment pilots.
+Utilize various engineering data sets to develop robust and capable factory processes.
+= Rolled out SPC and Control Charts across all significant PE processes within the CCA Factory.
+= Created PFMEA and Control Plans for applicable manufacturing equipment and processes.
+= Implement LEAN strategies including visual factory aspects and targets for production work cells.
+= Work cross-functionally to initiate Kaizen events focused on improving factory OEE metrics.
+
+
+
+===== OCR from resume_page_2.png =====
+
+Lead Process Engineering Manager
+Nypro, a Jabil Company / April 2016 — July 2019
+Directly responsible for managing a group of engineers on multiple Medical Device accounts.
+=  |nfluenced a team of Engineers supporting the Johnson & Johnson, ASP, and Stryker Medical accounts.
+= Supported multiple shift operations — 3 SMT Lines and numerous (HLA) High-Level Assembly work cells.
+*» Led a team of 10 engineers/technicians including performance reviews and employee development.
+= Performed high-level reviews of products and set up factory work cells and associated processes.
+= Traveled to Nypro Asheville, NC. Plant location to complete Six Sigma Black Belt Training.
+Provide engineering oversight and assign resources to support operations.
+= Supported manufacturing of Ethicon Endo-Surgery HLA, ASP Sterilization HLA, and Stryker Light-Helmet.
+= Assigned engineers to applicable projects and customer accounts.
+= Delivered PFMEA’s, Control Plans, DFM’s, DMAIC Project Charters, and Value Stream Maps.
+= Performed key equipment validations via IQ, OQ, and PQ format.
+Assist in quoting of new medical products and oversee process introductions and allocations.
+= Regularly interfaced with customers during business and project reviews.
+= Review Product Documentation and provide DFM / DFX packages and recommendations.
+= Utilize Smart Sheet to manage and share customer schedules and product information.
+= Worked cross-functionally to drive down production waste via LEAN practices.
+Senior Aerospace Manufacturing Engineer
+Extant Aerospace / May 2014 — October 2016
+Completed advanced engineering design reviews for aerospace production processes.
+= Developed programs for automation equipment and ordered required tooling.
+= Reviewed customer documentation and optimized production processes.
+=» Led product cycle time reduction project, reducing building time by 40%.
+= Designed SMT Stencils and programmed all SMT and Final Assembly equipment.
+Facilitate the transition of new military and commercial aviation accounts and products.
+= Worked with various aviation companies (L3, Boeing, Northrop Grumman) on project transfers.
+= Traveled to Vancouver, Canada on multiple occasions to manage product transition efforts.
+= Regularly met with customers, vendors, and suppliers to ensure smooth transitions.
+Achieved production run to rate performance targets through statistical process control and analysis.
+= Continuously drive improvements by establishing cost reduction opportunities and actions.
+= Created value stream maps, work cell layouts, process targets, and standard work sequences.
+= Realized a $30k cost savings by implementing Cree-form work benches and associated designs.
+Senior Process Engineer
+Nextek, Inc. / June 2010 — May 2014
+Implemented process controls and analyzed products for manufacturability.
+= Performed product reviews and programmed factory equipment via vendor software.
+= Reduced solder defects by 40% through Selective Solder programming and application.
+= Utilized Fuji, Juki, and Aegis Circuit CAM software to program SMT equipment.
+= Ordered required product fixturing and tooling in support of CCA processing.
+Reviewed customer documentation for current and NPI projects and products.
+= Reviewed ECN’s (Engineering Change Orders), Gerber / CAD Data, BOM'’s, and detailed drawings.
+= Set up production processes and optimize efficiency.
+= |mplemented new production equipment and validated installation and operation.
+Worked with the business unit development manager on customer accounts and awards.
+= Traveled to California to meet with customers on potential new products (Surefire — ASP)
+= Assisted in customer generation and worked within the EMS network on leads.
+
+
+
+===== OCR from resume_page_3.png =====
+
+Senior SMT Manufacturing Engineer
+Express Manufacturing Inc. / January 2007 — June 2010
+Launched NPI prototypes and defined electromechanical production operations.
+= Developed Teledyne product processes and interfaced with customer representatives.
+= Lead Engineer for multiple customer accounts — delivered robust process setups.
+= Reviewed / Created documentation (Instructions, Engineering Changes, Visual Aids, Etc.)
+= Ordered required equipment, tooling, fixtures, and final assembly tools for production.
+Directed the implementation of Aegis MES system throughout the focus factory.
+= Evaluated multiple MES platforms and deployed selected solutions.
+= Trained operations on new MES software and applications.
+Visited customer sites and engaged teams to deliver on the voice of customer expectations.
+= Met with multiple customers monthly to review projects and provide status.
+= Worked with cross-functional teams to resolve problems utilizing RCCA tools.
+= Gathered customer VOC and implemented aspects into production processes.
+SMT Process Engineering Technician
+Telco Solutions LLC. February 2002 — December 2006
+Responsible for electronics (SMT) and wire harness equipment and processes.
+= Programmed all SMT equipment including Fuji, Juki, Electrovert, Reflow Profiles, and Selective Solder.
+= Developed tooling and fixturing for products and processes.
+= |mplemented equipment and automation to increase process efficiency.
+Performed preventative maintenance and repaired equipment in a line-down state.
+= Performed preventative maintenance on process equipment.
+®» |nterfaced with machine vendors and assisted in equipment troubleshooting.
+= Attended vendor machine maintenance training programs and certification.
+Assisted operations in defining key process layouts to meet customer demand.
+= Performed layout of Cable Harness Wiring Board cell and increased output by 30%.
+= Deployed 7S initiatives across all production factories and organized work cells.
+= Trained operators and technicians on SMT and Final Assembly processes.
+Operations Team Supervisor
+Jabil Circuit February 1998 — January 2002
+Accountable for electronics (SMT) team development and supervision.
+= Managed a team of personnel (10-30 people) on the production floor.
+= Led the team in achieving operational metrics and target throughput of customer products.
+= |mplemented team-building techniques and inspired collaboration among members.
+Managed and tracked team performance and downtime metrics.
+= Tracked overall work cell metrics including efficiency, throughput, scrap, downtime, etc.
+= Worked cross-functionally on operations projects, budgets, and Lean production events.
+u Monitored team activities, training, and certifications.
+Supported various departments regarding operational requests and deliverables.
+= Developed customer products, routes, and sequences, as well as implemented improvement projects.
+= Worked with various departments including planning, procurement, and quality to maximize efficiency.
+= Attended team production meetings and assisted customers on plant tours.
+= Provided detailed reports on overall personnel, equipment, and metric data points.
+

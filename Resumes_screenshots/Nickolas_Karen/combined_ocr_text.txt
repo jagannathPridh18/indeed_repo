@@ -1,0 +1,68 @@
+
+
+===== OCR from resume_page_1.png =====
+
+Austin, TX (Open to relocation) A / 1 / www.linkedin.com/in/andrell-howard3
+SUMMARY
+Dynamic Engineering Manager with 10+ years of leadership in the U.S. Army, driving high-impact technical
+projects, cross-functional team performance, and operational excellence. Known for blending engineering insight
+with strategic project management to deliver scalable, secure, and efficient solutions across logistics,
+communications, and defense tech. Proven track record in mentoring engineers, integrating emerging technologies
+like Al and cloud platforms, and aligning engineering outcomes with business goals. Passionate about building
+agile teams and engineering processes that drive innovation and long-term success.
+COMPETENCIES
+Certifications: Certified Master Logistician / Leadership in Software Engineering / Manufacturing Skills Standard Council /
+Logistics Engineer / Google Cyber Security Certification
+Professional: Supplier Management / Agile Project Management / Cross-Functional Team Leadership/Leadership in Software
+Engineering / Military and Government Compliance
+Technology: Data Modeling / Database Query Optimization / Automated Data Validation / Bl Launchpap M S Project (Advanced
+Scheduling and Resource Loading) / Data Analysis and Reporting Security Information and Event Management (SIEM) / SAP /R
+/ SQL / Docker
+EDUCATION
+Master of Science in Engineering Management, Project Management | National University | San Diego, CA | Graduated 2024
+Bachelor of General Studies — Concentration in Health Professions & Psychology | Louisiana State University Alexandria |
+Alexandria, LA | Graduated 2023
+Associate of Science in Health Professions | Hawai‘i Pacific University | Honolulu, HI | Graduated 2018
+EXPERIENCE
+United States Army
+Engineering Manager, 2/2022 - Present
+e Led and coached a 15+ member cross-functional engineering team in cloud-based software development, systems
+architecture, and DevSecOps, resulting in a 20% increase in deployment efficiency.
+eo Spearheaded the implementation of Al-powered predictive maintenance platforms in partnership with the U.S. Army
+R&D Command, reducing system downtime by 30%.
+e Directed secure systems integration and developed a resilient communications platform enabling encrypted, real-time
+data transmission across remote operational theaters.
+e Championed Agile project methodologies to deliver high-impact technical initiatives under tight deadlines, ensuring
+compliance with military and federal standards.
+e Fostered engineering career development through structured mentorship and hands-on technical training, improving
+team retention and technical proficiency.
+Sotware Engineering Manager 2 /2017 - 1/2022
+e Managed software development teams focused on mission-critical logistics and healthcare platforms, enhancing
+reliability and scalability in high-demand environments.
+eo Designed and deployed custom enterprise software solutions to streamline inventory, transportation, and personnel
+tracking, cutting manual data entry by 40%.
+eo Partnered with UX and product teams to translate operational requirements into user-centered designs and
+actionable development roadmaps.
+e Drove Agile adoption across engineering squads, improving sprint delivery consistency and collaboration across
+distributed units.
+
+
+
+===== OCR from resume_page_2.png =====
+
+e Established KPIs and performance metrics for software teams, increasing deployment velocity and reducing post-
+
+release bugs by 35%.
+Technology Specialist, 1/2014 - 2/2017
+
+eo Oversaw the full lifecycle of mission-critical systems development to support combat and logistics operations,
+ensuring performance under extreme conditions.
+
+e Implemented Agile workflows and CI/CD pipelines, enhancing team productivity and accelerating delivery timelines by
+25%.
+
+e Integrated a real-time Al health insights system into frontline medical logistics platforms, providing customized
+medical readiness reports to command staff.
+
+e Conducted advanced database tuning and query optimization, reducing report generation time by 50%
+
